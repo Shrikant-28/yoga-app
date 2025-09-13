@@ -1,0 +1,48 @@
+.login-page-background {
+  --background: linear-gradient(135deg, #4e54c8, #8f94fb);
+}
+
+.login-grid {
+  height: 100%;
+}
+
+.login-card {
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.login-card-title {
+  font-size: 1.8rem;
+  font-weight: bold;
+  text-align: center;
+  color: #333;
+}
+
+.login-card-subtitle {
+  font-size: 0.95rem;
+  text-align: center;
+  color: #777;
+  margin-top: 4px;
+}
+
+.login-input {
+  margin-top: 15px;
+  border-radius: 12px;
+  background: #f7f8fa;
+  padding-left: 8px;
+}
+
+.login-button {
+  margin-top: 20px;
+  --border-radius: 12px;
+  --background: #4e54c8;
+  --background-activated: #3c40a0;
+}
+
+.iconMail {
+  font-size: 26px;
+  color: var(--highlight-color);
+  padding-right: 11px;
+  padding-left: 7px;
+}
