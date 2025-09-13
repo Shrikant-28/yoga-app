@@ -27,3 +27,12 @@ Project/
 ├── README.md
 ├── package.json           # Root package for managing scripts
 └── .gitignore
+
+```bash
+ionic build
+ionic cap sync android
+ionic cap open android
+
+ionic cap run android
+
+```
